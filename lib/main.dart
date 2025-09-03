@@ -120,3 +120,18 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 }
+
+List<bool> toBinary(int number) {
+  String base = number.toRadixString(2);
+  String binary = base.padLeft(5, '0');
+  List<bool> binaryList = [];
+  for (int i = 0; i <= binary.length; i++) {
+    if (binary[i] == "1") {
+      binaryList.add(true);
+    } else {
+      binaryList.add(false);
+    }
+  }
+  
+  return binaryList;
+}
